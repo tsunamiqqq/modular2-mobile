@@ -1,0 +1,9 @@
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/coverage/
+**/.idea/
+**/*.iml
+.DS_Store
+Thumbs.db
